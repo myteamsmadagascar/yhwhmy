@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Conférence Madagascar Télétravail</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(8,0,18,0.94),rgba(8,0,18,0.94)),
+    url('1000060468.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+
+    padding:20px;
+
+}
+
+.container{
+
+    max-width:1250px;
+
+    margin:auto;
+
+    background:#120020;
+
+    border-radius:32px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 0 45px rgba(0,0,0,0.6);
+
+}
+
+/* HERO */
+
+.hero{
+
+    background:
+    linear-gradient(135deg,#180028,#6d00c8);
+
+    padding:60px 40px;
+
+    position:relative;
+
+}
+
+.hero-grid{
+
+    display:grid;
+
+    grid-template-columns:420px 1fr;
+
+    gap:40px;
+
+    align-items:center;
+
+}
+
+.photo-box{
+
+    position:relative;
+
+}
+
+.photo-box img{
+
+    width:100%;
+
+    border-radius:30px;
+
+    object-fit:cover;
+
+    box-shadow:
+    0 0 25px rgba(0,0,0,0.45);
+
+}
+
+.badge{
+
+    position:absolute;
+
+    bottom:20px;
+    left:20px;
+
+    background:#ffd54d;
+
+    color:#220033;
+
+    padding:12px 18px;
+
+    border-radius:14px;
+
+    font-weight:700;
+
+    font-size:14px;
+
+}
+
+.hero h1{
+
+    color:#ffd54d;
+
+    font-size:52px;
+
+    line-height:1.25;
+
+    font-weight:800;
+
+}
+
+.hero p{
+
+    margin-top:25px;
+
+    font-size:21px;
+
+    line-height:1.9;
+
+}
+
+.highlight{
+
+    color:#ffd54d;
+    font-weight:700;
+
+}
+
+.slogan{
+
+    margin-top:30px;
+
+    background:rgba(255,255,255,0.08);
+
+    padding:22px;
+
+    border-radius:20px;
+
+    border-left:5px solid #ffd54d;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* CONTENT */
+
+.content{
+
+    padding:40px;
+
+}
+
+.info-box{
+
+    background:#24083b;
+
+    padding:30px;
+
+    border-radius:24px;
+
+    margin-bottom:35px;
+
+    line-height:2.2;
+
+    border-left:6px solid #ffd54d;
+
+}
+
+.section{
+
+    background:#1a062b;
+
+    padding:35px;
+
+    border-radius:26px;
+
+    margin-bottom:35px;
+
+    border:1px solid rgba(255,255,255,0.07);
+
+}
+
+.section h2{
+
+    color:#ffd54d;
+
+    margin-bottom:30px;
+
+    font-size:30px;
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:24px;
+
+}
+
+.full{
+
+    grid-column:1 / -1;
+
+}
+
+.form-group{
+
+    margin-bottom:22px;
+
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#f4f4f4;
+
+    font-size:15px;
+
+}
+
+textarea{
+
+    min-height:130px;
+
+    resize:vertical;
+
+}
+
+.payment-box{
+
+    background:#24083b;
+
+    padding:28px;
+
+    border-radius:22px;
+
+    line-height:2.2;
+
+}
+
+.payment-box h3{
+
+    color:#ffd54d;
+
+    margin-bottom:20px;
+
+}
+
+.summary{
+
+    margin-top:35px;
+
+    background:white;
+
+    color:#111;
+
+    padding:35px;
+
+    border-radius:26px;
+
+}
+
+.summary h3{
+
+    color:#6d00c8;
+
+    margin-bottom:25px;
+
+    font-size:30px;
+
+}
+
+.summary-box{
+
+    background:#f5f5f5;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    line-height:2.1;
+
+}
+
+.warning{
+
+    margin-top:25px;
+
+    background:#fff4d4;
+
+    color:#7b5800;
+
+    padding:20px;
+
+    border-radius:16px;
+
+    font-weight:600;
+
+    line-height:1.8;
+
+}
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    padding:24px;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(135deg,#ffd54d,#ffb300);
+
+    color:#220033;
+
+    font-size:22px;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-top:25px;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.footer{
+
+    background:#0d0018;
+
+    text-align:center;
+
+    padding:35px;
+
+    color:#ccc;
+
+    line-height:1.9;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+.hero-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.hero{
+
+    padding:40px 25px;
+
+}
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+.content{
+
+    padding:20px;
+
+}
+
+.section{
+
+    padding:22px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-grid">
+
+<div class="photo-box">
+
+<img src="1000060468.jpg" alt="Naomi Nisi">
+
+
+</div>
+
+</div>
+
+<div>
+
+<h1>
+
+CONFÉRENCE – ENTREPRENDRE ET TROUVER DES CLIENTS RÉGULIÈREMENT
+
+</h1>
+
+<p>
+
+Le vrai problème n’est pas :
+<span class="highlight">
+« Est-ce que le marché existe ? »
+</span>
+
+<br><br>
+
+Le vrai défi est :
+
+<span class="highlight">
+
+👉 Comment trouver des clients régulièrement,
+durablement et de manière sécurisée ?
+
+</span>
+
+</p>
+
+<div class="slogan">
+
+💡 Participez à la conférence et découvrez les étapes.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="content">
+
+<div class="info-box">
+
+📍 <strong>Lieu :</strong>
+Ankorondrano Antananarivo près Henri Fraise
+
+<br>
+
+📅 <strong>Jour :</strong>
+Jour au choix :du lundi au vendredi
+
+<br>
+📅 <strong>Soit de 8h30 à 12h30 :</strong>
+Soit de 8h30 à 12h30 soit de 13h30 à 17h30 
+<br>
+
+🕘 <strong>Session :</strong>
+Matin ou après-midi
+
+<br>
+
+⏳ <strong>Durée :</strong>
+4 heures
+
+<br>
+
+💰 <strong>Tarif conférence :</strong>
+100 000 Ar
+
+<br>
+
+📚 Audit rapide du projet + accompagnement stratégique inclus
+
+</div>
+
+<form
+action="https://formsubmit.co/myteamsmadagascar@gmail.com"
+method="POST"
+enctype="multipart/form-data"
+>
+
+<input type="hidden" name="_subject" value="Nouvelle inscription conférence">
+<input type="hidden" name="_next" value="merci.html">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+
+<!-- PARTICIPANT -->
+
+<div class="section">
+
+<h2>👤 Informations participant</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Nom et prénom</label>
+
+<input
+type="text"
+name="Nom prénom"
+required
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Âge</label>
+
+<input
+type="number"
+name="Âge"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Téléphone</label>
+
+<input
+type="tel"
+name="Téléphone"
+required
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+name="Email"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Fonction dans l’entreprise</label>
+
+<input
+type="text"
+name="Fonction entreprise"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Nombre d’employés</label>
+
+<input
+type="number"
+name="Nombre employés"
+>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ENTREPRISE -->
+
+<div class="section">
+
+<h2>🏢 Audit activité / entreprise</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Nom entreprise / projet</label>
+
+<input
+type="text"
+name="Entreprise projet"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Secteur d’activité</label>
+
+<input
+type="text"
+name="Secteur activité"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Depuis combien de temps ?</label>
+
+<input
+type="text"
+name="Ancienneté activité"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Clients réguliers actuellement ?</label>
+
+<select name="Clients réguliers">
+
+<option>Oui</option>
+<option>Non</option>
+<option>Quelques-uns</option>
+
+</select>
+
+</div>
+
+<div class="form-group full">
+
+<label>Lien site internet</label>
+
+<input
+type="url"
+name="Site internet"
+placeholder="https://..."
+>
+
+</div>
+
+<div class="form-group full">
+
+<label>Lien page Facebook</label>
+
+<input
+type="url"
+name="Page Facebook"
+placeholder="https://facebook.com/..."
+>
+
+</div>
+
+<div class="form-group full">
+
+<label>Brochure commerciale / présentation</label>
+
+<input
+type="file"
+name="Brochure commerciale"
+>
+
+</div>
+
+<div class="form-group full">
+
+<label>
+Pourquoi souhaitez-vous suivre cette conférence ?
+</label>
+
+<textarea
+name="Objectifs conférence"
+placeholder="Décrivez vos attentes..."
+></textarea>
+
+</div>
+
+<div class="form-group full">
+
+<label>
+Plans marketing et communication actuels
+</label>
+
+<textarea
+name="Marketing actuel"
+placeholder="Facebook Ads, prospection, flyers..."
+></textarea>
+
+</div>
+
+<div class="form-group full">
+
+<label>
+Difficultés principales
+</label>
+
+<textarea
+name="Difficultés"
+placeholder="Clients, visibilité, ventes..."
+></textarea>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ORGANISATION -->
+
+<div class="section">
+
+<h2>🗓️ Organisation conférence</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Jour choisi</label>
+
+<select name="Jour conférence">
+
+<option>Lundi</option>
+<option>Mardi</option>
+<option>Mercredi</option>
+<option>Jeudi</option>
+<option>Vendredi</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Session choisie</label>
+
+<select name="Session conférence">
+
+<option>Matin</option>
+<option>Après-midi</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Date conférence</label>
+
+<input
+type="date"
+name="Date conférence"
+required
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Heure conférence</label>
+
+<input
+type="time"
+name="Heure conférence"
+required
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Durée conférence</label>
+
+<input
+type="text"
+name="Durée conférence"
+value="4 heures"
+readonly
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Nombre de participants</label>
+
+<input
+type="number"
+name="Nombre participants"
+placeholder="1"
+>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- OUTILS -->
+
+<div class="section">
+
+<h2>💻 Outils à apporter</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Smartphone</label>
+
+<input
+type="text"
+name="Smartphone"
+placeholder="Marque et modèle"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>RAM Smartphone</label>
+
+<input
+type="text"
+name="RAM smartphone"
+placeholder="8 Go"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Tablette</label>
+
+<input
+type="text"
+name="Tablette"
+placeholder="Marque et modèle"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>RAM Tablette</label>
+
+<input
+type="text"
+name="RAM tablette"
+placeholder="4 Go"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>PC portable</label>
+
+<input
+type="text"
+name="PC portable"
+placeholder="HP, Dell..."
+>
+
+</div>
+
+<div class="form-group">
+
+<label>RAM PC</label>
+
+<input
+type="text"
+name="RAM PC"
+placeholder="16 Go"
+>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ACCOMPAGNEMENT -->
+
+<div class="section">
+
+<h2>🚀 Accompagnement souhaité</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Accompagnement principal</label>
+
+<select name="Accompagnement principal">
+
+<option>Création digitale</option>
+<option>Vidéo spot publicitaire</option>
+<option>Prospection client</option>
+<option>Conférence individuelle</option>
+<option>Formation employés</option>
+<option>Autre</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Souhaitez-vous un suivi après conférence ?</label>
+
+<select name="Suivi">
+
+<option>Oui</option>
+<option>Non</option>
+<option>À discuter</option>
+
+</select>
+
+</div>
+
+<div class="form-group full">
+
+<label>Autre besoin</label>
+
+<textarea
+name="Autre besoin"
+placeholder="Décrivez votre besoin..."
+></textarea>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PAIEMENT -->
+
+<div class="section">
+
+<h2>💳 Paiement conférence</h2>
+
+<div class="payment-box">
+
+<h3>Modes de paiement</h3>
+
+🌐 Carte bancaire :
+https://madagascarteletravail.myteams-madagascar.space/
+
+<br>
+
+🟠 Orange Money :
+032 60 964 49
+
+<br>
+
+🔵 Mvola :
+038 19 191 34
+
+<br>
+
+🔴 Airtel Money :
+033 29 430 07
+
+</div>
+
+<div class="grid" style="margin-top:25px;">
+
+<div class="form-group">
+
+<label>Mode de paiement</label>
+
+<select name="Mode paiement">
+
+<option>Carte bancaire</option>
+<option>Orange Money</option>
+<option>Mvola</option>
+<option>Airtel Money</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Type paiement</label>
+
+<select name="Type paiement">
+
+<option>Total</option>
+<option>Partiel</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Montant total</label>
+
+<input
+type="text"
+name="Montant total"
+value="100000 Ar"
+readonly
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Montant payé ce jour</label>
+
+<input
+type="number"
+name="Montant payé"
+placeholder="50000"
+required
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Montant restant</label>
+
+<input
+type="number"
+name="Montant restant"
+placeholder="50000"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>À payer le</label>
+
+<input
+type="datetime-local"
+name="Date paiement restant"
+>
+
+</div>
+
+<div class="form-group full">
+
+<label>Référence transaction</label>
+
+<input
+type="text"
+name="Référence transaction"
+required
+>
+
+</div>
+
+</div>
+
+<div class="warning">
+
+⚠️ Le montant restant devra être réglé
+au plus tard 2 heures avant le début de la séance.
+
+<br><br>
+
+⚠️ PS : Aucun paiement effectué n’est remboursable
+en guise de blocage de la place.
+
+</div>
+
+</div>
+
+<button type="submit">
+
+✅ VALIDER MON INSCRIPTION
+
+</button>
+
+</form>
+
+</div>
+
+<div class="footer">
+
+🎤 Naomi Nisi<br>
+
+Dirigeante d’entreprise & consultante en entrepreneuriat
+
+</div>
+
+</div>
+
+</body>
+</html>
