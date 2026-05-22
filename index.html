@@ -25,7 +25,7 @@ html{
 body{
 
     background:
-    linear-gradient(rgba(8,0,20,0.93),rgba(8,0,20,0.93)),
+    linear-gradient(rgba(8,0,20,0.92),rgba(8,0,20,0.92)),
     url('1000060468.jpg');
 
     background-size:cover;
@@ -40,7 +40,7 @@ body{
 
 .hero{
 
-    padding:40px 20px;
+    padding:30px 15px;
 
 }
 
@@ -51,14 +51,14 @@ body{
     margin:auto;
 
     background:
-    linear-gradient(145deg,#1b0031,#6700c4,#35005f);
+    linear-gradient(145deg,#23003d,#6f00cc,#390062);
 
     border-radius:35px;
 
     overflow:hidden;
 
     box-shadow:
-    0 0 45px rgba(0,0,0,0.55);
+    0 0 40px rgba(0,0,0,0.5);
 
 }
 
@@ -66,66 +66,28 @@ body{
 
     display:grid;
 
-    grid-template-columns:430px 1fr;
+    grid-template-columns:420px 1fr;
 
     gap:50px;
 
     align-items:center;
 
-    padding:55px;
+    padding:50px;
 
 }
 
-/* PHOTO */
-
-.left{
-
-    position:relative;
-
-}
+/* LEFT */
 
 .left img{
 
     width:100%;
 
-    border-radius:30px;
+    border-radius:28px;
 
-    object-fit:cover;
-
-    border:4px solid rgba(255,255,255,0.12);
+    border:4px solid rgba(255,255,255,0.08);
 
     box-shadow:
-    0 0 35px rgba(0,0,0,0.45);
-
-    transition:0.4s;
-
-}
-
-.left img:hover{
-
-    transform:scale(1.02);
-
-}
-
-.badge{
-
-    position:absolute;
-
-    bottom:18px;
-    left:18px;
-
-    background:
-    linear-gradient(135deg,#ffd54d,#ff9800);
-
-    color:#220033;
-
-    padding:12px 18px;
-
-    border-radius:14px;
-
-    font-weight:800;
-
-    font-size:14px;
+    0 0 30px rgba(0,0,0,0.4);
 
 }
 
@@ -153,18 +115,13 @@ body{
 
     font-weight:800;
 
-    background:
-    linear-gradient(135deg,#ffe27a,#ffb300);
-
-    -webkit-background-clip:text;
-
-    -webkit-text-fill-color:transparent;
+    color:#ffd54d;
 
 }
 
 .right p{
 
-    margin-top:30px;
+    margin-top:28px;
 
     font-size:22px;
 
@@ -182,20 +139,23 @@ body{
 
 }
 
+/* INFO BOX */
+
 .info-box{
 
     margin-top:35px;
 
-    background:
-    linear-gradient(135deg,rgba(255,255,255,0.08),rgba(255,255,255,0.03));
+    background:rgba(255,255,255,0.08);
 
-    padding:30px;
+    padding:28px;
 
     border-radius:25px;
 
     border-left:5px solid #ffd54d;
 
     line-height:2.2;
+
+    font-size:17px;
 
 }
 
@@ -223,7 +183,7 @@ body{
 
     text-decoration:none;
 
-    padding:22px 34px;
+    padding:20px 30px;
 
     border-radius:18px;
 
@@ -231,17 +191,15 @@ body{
 
     font-weight:800;
 
-    transition:0.35s;
+    transition:0.3s;
 
     display:flex;
 
-    align-items:center;
-
     justify-content:center;
 
-    gap:10px;
+    align-items:center;
 
-    min-width:260px;
+    text-align:center;
 
 }
 
@@ -257,12 +215,6 @@ body{
 
 }
 
-.btn-primary:hover{
-
-    transform:translateY(-4px) scale(1.02);
-
-}
-
 .btn-secondary{
 
     background:
@@ -270,14 +222,11 @@ body{
 
     color:white;
 
-    box-shadow:
-    0 10px 25px rgba(0,114,255,0.35);
-
 }
 
-.btn-secondary:hover{
+.btn:hover{
 
-    transform:translateY(-4px) scale(1.02);
+    transform:translateY(-3px);
 
 }
 
@@ -290,11 +239,11 @@ body{
     margin:40px auto;
 
     background:
-    linear-gradient(145deg,#120020,#1d0038);
+    linear-gradient(145deg,#140022,#22003c);
 
     border-radius:35px;
 
-    padding:55px;
+    padding:50px;
 
     box-shadow:
     0 0 35px rgba(0,0,0,0.35);
@@ -313,9 +262,9 @@ body{
 
 .details p{
 
-    line-height:2;
-
     font-size:18px;
+
+    line-height:2;
 
     color:#f1f1f1;
 
@@ -333,15 +282,15 @@ body{
 
     list-style:none;
 
-    margin-bottom:18px;
-
-    line-height:1.9;
+    margin-bottom:16px;
 
     background:rgba(255,255,255,0.05);
 
-    padding:18px 20px;
+    padding:18px;
 
     border-radius:18px;
+
+    line-height:1.8;
 
 }
 
@@ -357,9 +306,9 @@ body{
 
 .flyer-title{
 
-    color:#ffd54d;
+    font-size:34px;
 
-    font-size:36px;
+    color:#ffd54d;
 
     margin-bottom:25px;
 
@@ -375,7 +324,7 @@ body{
 
     cursor:pointer;
 
-    transition:0.35s;
+    transition:0.3s;
 
     border:3px solid rgba(255,255,255,0.08);
 
@@ -386,7 +335,7 @@ body{
 
 .flyer:hover{
 
-    transform:scale(1.015);
+    transform:scale(1.01);
 
 }
 
@@ -434,22 +383,9 @@ body{
 .modal img{
 
     max-width:95%;
-
     max-height:85vh;
 
     border-radius:20px;
-
-}
-
-.modal-buttons{
-
-    margin-top:25px;
-
-    display:flex;
-
-    gap:18px;
-
-    flex-wrap:wrap;
 
 }
 
@@ -462,7 +398,7 @@ body{
     margin:40px auto;
 
     background:
-    linear-gradient(145deg,#120020,#1d0038);
+    linear-gradient(145deg,#140022,#22003c);
 
     border-radius:35px;
 
@@ -522,19 +458,6 @@ select{
 
     font-size:15px;
 
-    transition:0.3s;
-
-}
-
-input:focus,
-textarea:focus,
-select:focus{
-
-    outline:none;
-
-    box-shadow:
-    0 0 0 4px rgba(255,213,77,0.35);
-
 }
 
 textarea{
@@ -566,15 +489,57 @@ button{
 
     cursor:pointer;
 
-    transition:0.35s;
-
     margin-top:25px;
+
+    transition:0.3s;
 
 }
 
 button:hover{
 
     transform:translateY(-3px);
+
+}
+
+/* OFFICIAL */
+
+.official{
+
+    margin-top:35px;
+
+    text-align:center;
+
+    line-height:1.8;
+
+    color:#ddd;
+
+    font-size:15px;
+
+}
+
+.official strong{
+
+    color:#ffd54d;
+
+    font-size:18px;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+    background:#0d0018;
+
+    padding:35px;
+
+    text-align:center;
+
+    color:#ddd;
+
+    line-height:1.9;
+
+    margin-top:40px;
 
 }
 
@@ -600,7 +565,7 @@ button:hover{
 
     gap:12px;
 
-    padding:16px 22px;
+    padding:15px 22px;
 
     border-radius:60px;
 
@@ -611,37 +576,11 @@ button:hover{
     box-shadow:
     0 10px 25px rgba(0,0,0,0.35);
 
-    transition:0.3s;
-
-}
-
-.whatsapp:hover{
-
-    transform:scale(1.05);
-
 }
 
 .whatsapp img{
 
     width:30px;
-
-}
-
-/* FOOTER */
-
-.footer{
-
-    background:#0d0018;
-
-    padding:35px;
-
-    text-align:center;
-
-    color:#ddd;
-
-    line-height:1.9;
-
-    margin-top:40px;
 
 }
 
@@ -690,9 +629,9 @@ button:hover{
 .details,
 .contact{
 
-    padding:28px;
-
     margin:20px;
+
+    padding:28px;
 
 }
 
@@ -721,12 +660,6 @@ button:hover{
 <div class="left">
 
 <img src="1000060468.jpg" alt="Naomi Nisi">
-
-<div class="badge">
-
-🎤 CONFÉRENCE BUSINESS
-
-</div>
 
 </div>
 
@@ -796,6 +729,18 @@ Matin ou après-midi
 📩 DEMANDE D’INFORMATION
 
 </a>
+
+</div>
+
+<div class="official">
+
+⚠️ Seul site officiel d’inscription valable :
+
+<br><br>
+
+<strong>
+conf.myteams-madagascar.space
+</strong>
 
 </div>
 
@@ -913,9 +858,9 @@ onclick="openFlyer()"
 
 <img src="flyer.png">
 
-<div class="modal-buttons">
+<div class="flyer-buttons">
 
-<button onclick="closeFlyer()">
+<button onclick="closeFlyer()" class="btn btn-secondary">
 
 ⬅️ RETOUR
 
